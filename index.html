@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinisa Sutthamat — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-inner">
+        <a href="index.html#top" class="nav-mark">PORTFOLIO</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero wrap section-block" id="top">
+      <div>
+        <h1 style="font-size: clamp(2.2rem, 4.5vw, 3.2rem); line-height: 1.15">
+          Pinisa Sutthamat<span
+            style="
+              display: block;
+              font-size: 0.45em;
+              color: var(--text-muted);
+              font-weight: 500;
+              margin-top: 10px;
+            "
+            >นางสาวพินิสา สุทธมาตย์</span
+          >
+        </h1>
+        <p style="margin-top: 16px; color: var(--text-muted)">
+          นักศึกษาชั้นปีที่ 3 สาขา Computer Science มหาวิทยาลัยขอนแก่น
+          มีพื้นฐานด้านวิทยาการคอมพิวเตอร์ Data Structures, Database และ API
+          รวมถึงการออกแบบ Process Mapping, Flowchart และ UI/UX Design
+        </p>
+        <div style="margin-top: 24px; display: flex; gap: 12px">
+          <a
+            href="Pinisa_Sutthamat_Resume.pdf"
+            target="_blank"
+            class="btn btn-solid"
+            >ดู Resume (PDF)</a
+          >
+          <a href="#projects" class="btn btn-outline">ดูผลงานโปรเจกต์</a>
+        </div>
+      </div>
+
+      <div class="avatar-box">
+        <img
+          src="images/profile.jpg"
+          alt="Pinisa Sutthamat"
+          onerror="
+            this.style.display = 'none';
+            this.nextElementSibling.style.display = 'flex';
+          "
+        />
+        <div
+          style="
+            display: none;
+            width: 100%;
+            height: 100%;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-family: &quot;JetBrains Mono&quot;;
+            text-align: center;
+            padding: 20px;
+          "
+        >
+          📷 [profile.jpg]
+        </div>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="wrap section-block">
+      <h2 class="section-title">About Me</h2>
+      <div class="info-card">
+        <p style="color: var(--text-muted); margin-bottom: 12px">
+          นักศึกษา Computer Science ที่ผ่านการศึกษาและมีพื้นฐานในรายวิชา
+          Software Design & Development, Database Management Systems, User
+          Experience Design, Data Structure, Web Technologies, Operating System
+          และ Artificial Intelligence
+        </p>
+        <p style="color: var(--text-muted)">
+          มีประสบการณ์ทำโปรเจกต์พัฒนาระบบ โดยทำหน้าที่รวบรวม Requirement, ออกแบบ
+          Information Architecture, เขียน ER Diagram, พัฒนา SQL Queries และสร้าง
+          Wireframe บน Figma
+        </p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="wrap section-block">
+      <h2 class="section-title">Education</h2>
+      <div class="info-card">
+        <h3 style="margin-bottom: 4px">Khon Kaen University</h3>
+        <p style="color: var(--text-muted); font-size: 0.95rem">
+          Bachelor of Science in Computer Science (2024 — Present)
+        </p>
+        <div
+          style="
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--accent-primary);
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 4px 12px;
+            border-radius: 6px;
+            margin: 12px 0;
+          "
+        >
+          GPA: 3.43 / 4.00
+        </div>
+        <div class="course-tags">
+          <span class="course-tag">Software Design & Development</span>
+          <span class="course-tag">Database Management Systems</span>
+          <span class="course-tag">User Experience Design</span>
+          <span class="course-tag">Web Technologies</span>
+          <span class="course-tag">Operating System</span>
+          <span class="course-tag">Artificial Intelligence</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="wrap section-block">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-container">
+        <div class="info-card">
+          <h3
+            style="
+              color: var(--accent-primary);
+              font-family: &quot;JetBrains Mono&quot;;
+              margin-bottom: 12px;
+              font-size: 1.05rem;
+            "
+          >
+            Business & Product
+          </h3>
+          <div class="skill-pills">
+            <span class="pill">Requirement Analysis</span>
+            <span class="pill">User Stories</span>
+            <span class="pill">Process Mapping</span>
+            <span class="pill">Feature Prioritization</span>
+            <span class="pill">Agile / Scrum</span>
+            <span class="pill">SDLC</span>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3
+            style="
+              color: var(--accent-primary);
+              font-family: &quot;JetBrains Mono&quot;;
+              margin-bottom: 12px;
+              font-size: 1.05rem;
+            "
+          >
+            System & Database
+          </h3>
+          <div class="skill-pills">
+            <span class="pill">UML / Sequence Diagram</span>
+            <span class="pill">ERD / Relational DB</span>
+            <span class="pill">SQL</span>
+            <span class="pill">REST API & JSON</span>
+            <span class="pill">UI/UX Design (Figma)</span>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3
+            style="
+              color: var(--accent-primary);
+              font-family: &quot;JetBrains Mono&quot;;
+              margin-bottom: 12px;
+              font-size: 1.05rem;
+            "
+          >
+            Languages & Tools
+          </h3>
+          <div class="skill-pills">
+            <span class="pill">Java / Python / JS</span>
+            <span class="pill">HTML / CSS</span>
+            <span class="pill">Figma / Draw.io</span>
+            <span class="pill">Git / VS Code</span>
+            <span class="pill">English (Working)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="wrap section-block">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-list">
+        <div class="project-card-summary">
+          <div>
+            <h3 style="font-size: 1.3rem">
+              Tourist Attraction Recommendation Website
+            </h3>
+            <p
+              style="
+                font-weight: 600;
+                color: var(--accent-primary);
+                font-size: 0.9rem;
+                margin-top: 2px;
+              "
+            >
+              Role: Business Analyst & UI/UX Designer
+            </p>
+            <p style="margin: 8px 0 14px; color: var(--text-muted)">
+              วิเคราะห์ความต้องการผู้ใช้และแปลงเป็น ฟีเจอร์ของเว็บไซต์/User
+              Flows, ออกแบบ Responsive Wireframes & Prototypes บน Figma
+              รวมถึงกำหนด Information Architecture และ Search/Filter System
+            </p>
+            <div class="tag-row">
+              <span class="tag">Requirement Analysis</span>
+              <span class="tag">Information Architecture</span>
+              <span class="tag">Figma</span>
+              <span class="tag">UI/UX Design</span>
+            </div>
+          </div>
+          <div>
+            <a href="project-tourist.html" class="btn btn-outline"
+              >รายละเอียด (Case Study) →</a
+            >
+          </div>
+        </div>
+
+        <div class="project-card-summary">
+          <div>
+            <h3 style="font-size: 1.3rem">Flower Shop Mobile Application</h3>
+            <p
+              style="
+                font-weight: 600;
+                color: var(--accent-primary);
+                font-size: 0.9rem;
+                margin-top: 2px;
+              "
+            >
+              Role: Product Owner & System Designer
+            </p>
+            <p style="margin: 8px 0 14px; color: var(--text-muted)">
+              กำหนด Product Requirements, จัดทำ User Stories
+              สำหรับระบบสั่งซื้อ/ชำระเงิน/การจัดการตะกร้าสินค้า,
+              จัดลำดับความสำคัญของฟีเจอร์ (Feature Prioritization) และสร้าง UML
+              Diagrams ส่งต่อให้ทีมพัฒนา
+            </p>
+            <div class="tag-row">
+              <span class="tag">Product Owner</span>
+              <span class="tag">User Stories</span>
+              <span class="tag">Feature Prioritization</span>
+              <span class="tag">UML Diagrams</span>
+            </div>
+          </div>
+          <div>
+            <a href="project-flower.html" class="btn btn-outline"
+              >รายละเอียด (Case Study) →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="wrap section-block">
+      <h2 class="section-title">Experience & Activities</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-meta">USA — Work & Travel</div>
+          <div>
+            <h3 style="margin-bottom: 4px; font-size: 1.1rem">
+              International Work Experience — Server, Crew Member
+            </h3>
+            <div class="course-tags">
+              <span class="course-tag">ทำงานร่วมกับทีมต่างชาติ</span>
+              <span class="course-tag">สื่อสารภาษาอังกฤษในชีวิตประจำวัน</span>
+              <span class="course-tag">แก้ไขปัญหาเฉพาะหน้าได้อย่างมีประสิทธิภาพ</span>
+              <span class="course-tag">เรียนรู้การทำงานในสถานการณ์กดดัน</span>
+              <span class="course-tag">การทำงานเป็นทีมและเป็นระบบ</span>
+              <span class="course-tag">การปรับตัว</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-meta">KHON KAEN UNIV.</div>
+          <div>
+            <h3 style="margin-bottom: 4px; font-size: 1.1rem">
+              Faculty Basketball Club — Event Coordinator & Content Creator
+            </h3>
+              <div class="course-tags">
+              <span class="course-tag">วางแผนจัดกิจกรรมการแข่งขันบาสเกตบอล</span>
+              <span class="course-tag">บริหารจัดการตารางเวลาแข่งขัน</span>
+              <span class="course-tag">ประชาสัมพันธ์ผ่านโซเชียลมีเดีย</span>
+              <span class="course-tag">คิด content โปรโมทชมรม</span>
+              <span class="course-tag">เป็นพิธีกรดำเนินงานในการแข่งขัน</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <footer id="contact" class="section-block">
+      <div class="wrap">
+        <h2 class="contact-lead">Contact</h2>
+        <p style="color: #94a3b8; margin-bottom: 24px">
+          เปิดรับโอกาสในการฝึกงานและพร้อมเรียนรู้สกิลใหม่ๆ
+          สามารถติดต่อได้ผ่านช่องทางด้านล่าง
+        </p>
+
+        <div class="contact-links">
+          <a href=""><span class="label">EMAIL</span> pinisa.sut@gmail.com</a>
+          <a href=""><span class="label">PHONE</span> 065-513-8166</a>
+          <a
+            href="https://www.linkedin.com/in/pinisa-sutthamat-2a4742423/"
+            target="_blank"
+            ><span class="label">LINKEDIN</span> Pinisa Sutthamat</a
+          >
+          <a href=""><span class="label">LOCATION</span> Khon Kaen, Thailand</a>
+        </div>
+
+        <div class="foot-bottom">
+          <span>© Pinisa Sutthamat</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

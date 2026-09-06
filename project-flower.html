@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flower Shop Database System — Case Study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-mark">PORTFOLIO</a>
+      <div class="nav-links">
+        <a href="index.html#projects">← กลับหน้าหลัก</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap case-header">
+    <p class="section-tag">CASE STUDY</p>
+    <h1 style="font-size: clamp(2rem, 4vw, 2.8rem);">Flower Shop Mobile App & Database System</h1>
+    <p style="color: var(--text-muted); font-size: 1.1rem; margin-top: 8px;">ระบบจัดการร้านดอกไม้และการออกแบบสถาปัตยกรรมฐานข้อมูล SQL</p>
+
+    <div class="case-meta-grid">
+      <div class="meta-item">
+        <span class="meta-label">ROLE</span>
+        <span class="meta-val">Database Designer & Analyst</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">DURATION</span>
+        <span class="meta-val">1 Semester (Academic)</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">SKILLS USED</span>
+        <span class="meta-val">Figma, ERD, UML, SQL, Database Design</span>
+      </div>
+    </div>
+
+    <div class="detail-block">
+      <h3>System Architecture & UI Showcase</h3>
+      <div class="slider-container">
+        <div class="slider-item"><img src="images/flower-1.png" alt="UI แอปสั่งซื้อ" onerror="this.parentNode.innerHTML='🖼️ [รูปที่ 1: flower-1.png (UI)]'"></div>
+        <div class="slider-item"><img src="images/flower-2.png" alt="ERD Diagram" onerror="this.parentNode.innerHTML='🖼️ [รูปที่ 2: flower-2.png (ERD)]'"></div>
+        <div class="slider-item"><img src="images/flower-3.png" alt="UML Diagram" onerror="this.parentNode.innerHTML='🖼️ [รูปที่ 3: flower-3.png (UML)]'"></div>
+      </div>
+    </div>
+
+    <div class="detail-block">
+      <h3>1. โจทย์และเป้าหมาย (Problem & System Scope)</h3>
+      <p style="color: var(--text-muted);">ร้านขายดอกไม้ทั่วไปมักประสบปัญหาสต็อกสินค้าไม่ตรง และความซับซ้อนในการคำนวณราคาดอกไม้ตามสั่ง โปรเจกต์นี้จึงมุ่งเน้นการออกแบบระบบฐานข้อมูล relational database เพื่อรองรับการสั่งซื้อ และควบคุมคลังสินค้า</p>
+    </div>
+
+    <div class="detail-block">
+      <h3>2. การออกแบบระบบและฐานข้อมูล (Database Architecture)</h3>
+      <ul style="margin-left: 20px; color: var(--text-muted); display:flex; flex-direction:column; gap:10px;">
+        <li><strong>ER Diagram Design:</strong> ออกแบบ Entity-Relationship Diagram วิเคราะห์ Entity หลัก เช่น Customers, Orders, Flowers, Inventory และ Categories</li>
+        <li><strong>Normalization:</strong> ทำการปรับโครงสร้างข้อมูลให้อยู่ในรูปแบบ Normal Forms (3NF) เพื่อลดความซ้ำซ้อนของข้อมูลและป้องกันปัญหา Data Anomaly</li>
+        <li><strong>SQL Implementation:</strong> เขียนคำสั่ง SQL ในการสร้าง Table, Foreign Key Constraints, Triggers สำหรับตัดสต็อกสินค้า และ Queries สำหรับการรายงานยอดขาย</li>
+      </ul>
+    </div>
+
+    <div class="detail-block">
+      <h3>3. สิ่งที่ได้เรียนรู้ (Key Takeaways)</h3>
+      <p style="color: var(--text-muted);">เข้าใจหลักการออกแบบ Relational Database สามารถแปลงโจทย์ธุรกิจออกมาเป็นโครงสร้าง Data Schema และใช้ภาษา SQL ในการจัดการข้อมูลได้</p>
+    </div>
+
+    <div style="margin-top: 40px;">
+      <a href="index.html#projects" class="btn btn-solid">← กลับไปดูโปรเจกต์อื่น</a>
+    </div>
+  </main>
+
+ <footer id="contact" class="section-block">
+    <div class="wrap">
+      <h2 class="contact-lead">Contact</h2>
+      <p style="color: #94A3B8; margin-bottom: 24px;">เปิดรับโอกาสในการฝึกงานและพร้อมเรียนรู้สกิลใหม่ๆ สามารถติดต่อได้ผ่านช่องทางด้านล่าง</p>
+      
+      <div class="contact-links">
+        <a href=""><span class="label">EMAIL</span> pinisa.sut@gmail.com</a>
+        <a href=""><span class="label">PHONE</span> 065-513-8166</a>
+        <a href="https://www.linkedin.com/in/pinisa-sutthamat-2a4742423/" target="_blank"><span class="label">LINKEDIN</span> Pinisa Sutthamat</a>
+        <a href=""><span class="label">LOCATION</span> Khon Kaen, Thailand</a>
+      </div>
+
+      <div class="foot-bottom">
+        <span>© Pinisa Sutthamat</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
