@@ -6,12 +6,12 @@
   --bg-card: #FFFFFF;          /* การ์ดสีขาวสะอาด */
   
   /* TEXT COLORS */
-  --text-main: #334155;        /* สีเนื้อหาหลัก (Slate 700) - ไม่ใช่สีดำ */
+  --text-main: #334155;        /* สีเนื้อหาหลัก (Slate 700) */
   --text-muted: #64748B;       /* สีตัวหนังสือรอง (Slate 500) */
   
-  /* HEADER & ACCENT COLORS (โทนเดียวกับ Footer) */
-  --header-color: #1E293B;     /* หัวข้อหลัก: สีฟ้าสว่างพรีเมียม (Sky 600) */
-  --header-sub: #0F172A;       /* หัวข้อย่อย: สีกรมท่าเข้มลึก (Slate 900) - ไม่ใช่สีดำ */
+  /* HEADER & ACCENT COLORS */
+  --header-color: #1E293B;     /* หัวข้อหลัก: สีฟ้าสว่างพรีเมียม */
+  --header-sub: #0F172A;       /* หัวข้อย่อย: สีกรมท่าเข้มลึก */
   --accent-primary: #0284C7;   /* สีไฮไลต์หลัก */
   --accent-light: #F0F9FF;     /* สีพื้นหลังปุ่ม/แท็กไฮไลต์ */
   
@@ -33,10 +33,9 @@ body {
   font-weight: 400;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
 }
 
-/* HEADINGS OVERRIDE (NO BLACK) */
+/* HEADINGS OVERRIDE */
 h1 {
   font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Thai', sans-serif;
   font-weight: 800;
@@ -47,7 +46,7 @@ h1 {
 h2.section-title {
   font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Thai', sans-serif;
   font-weight: 700;
-  color: var(--header-color) !important; /* เปลี่ยนหัวข้อ Section เป็นสีฟ้าพรีเมียม */
+  color: var(--header-color) !important;
   letter-spacing: -0.02em;
 }
 
@@ -215,25 +214,108 @@ nav {
   box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);
 }
 
-/* SLIDER FOR CASE STUDY */
-.slider-container {
-  display: flex;
-  gap: 16px;
-  overflow-x: auto;
+/* TOURIST WEBSITE GALLERY (HORIZONTAL SCROLL) */
+.tourist-gallery-grid {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 20px;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto !important;
+  overflow-y: hidden;
   scroll-snap-type: x mandatory;
-  padding-bottom: 12px;
-  margin: 20px 0;
+  padding: 12px 4px 20px 4px;
+  margin-top: 16px;
+  -webkit-overflow-scrolling: touch;
 }
-.slider-item {
-  flex: 0 0 80%;
+
+.tourist-gallery-grid::-webkit-scrollbar {
+  height: 8px;
+}
+.tourist-gallery-grid::-webkit-scrollbar-track {
+  background: #F1F5F9;
+  border-radius: 10px;
+}
+.tourist-gallery-grid::-webkit-scrollbar-thumb {
+  background: var(--border-line);
+  border-radius: 10px;
+}
+.tourist-gallery-grid::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+.tourist-image-card {
+  flex: 0 0 85% !important;
+  width: 85% !important;
   scroll-snap-align: start;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--border-line);
-  background: var(--bg-card);
-  aspect-ratio: 16 / 9;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  background: #FFFFFF;
 }
-.slider-item img { width: 100%; height: 100%; object-fit: cover; }
+
+.tourist-image-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* MOBILE APP SCREENSHOTS (HORIZONTAL SCROLL) */
+.mobile-vertical-list {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 20px;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto !important;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  padding: 12px 4px 20px 4px;
+  margin-top: 16px;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Custom Horizontal Scrollbar */
+.mobile-vertical-list::-webkit-scrollbar {
+  height: 8px;
+}
+.mobile-vertical-list::-webkit-scrollbar-track {
+  background: #F1F5F9;
+  border-radius: 10px;
+}
+.mobile-vertical-list::-webkit-scrollbar-thumb {
+  background: var(--border-line);
+  border-radius: 10px;
+}
+.mobile-vertical-list::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+.mobile-frame {
+  flex: 0 0 200px !important; 
+  max-height: 380px;         
+  scroll-snap-align: start;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--border-line);
+  background: #000000;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mobile-frame img {
+  width: 100%;
+  height: 100%;              
+  max-height: 380px;         
+  display: block;
+  object-fit: cover;         
+}
+
+.mobile-frame:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(2, 132, 199, 0.15);
+}
 
 /* CASE STUDY PAGE */
 .case-header { padding: 40px 0 20px; }
@@ -272,7 +354,7 @@ nav {
 }
 .timeline-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--accent-primary); font-weight: 600; }
 
-/* FOOTER (คงโทนสีกรมท่าเข้มเดิม) */
+/* FOOTER */
 footer {
   background: #0B1120;
   color: #FFFFFF;
@@ -284,7 +366,7 @@ footer {
   font-size: clamp(1.6rem, 3.5vw, 2.2rem);
   max-width: 22ch;
   line-height: 1.35;
-  color: #38BDF8 !important; /* ฟ้าสว่างสไตล์ Footer */
+  color: #38BDF8 !important;
 }
 .contact-links {
   margin-top: 28px;
@@ -327,4 +409,6 @@ footer {
   .hero, .grid-2col, .skills-container { grid-template-columns: 1fr; }
   .timeline-item { grid-template-columns: 1fr; gap: 4px; }
   .contact-links { grid-template-columns: 1fr; }
+  .mobile-frame { flex: 0 0 75% !important; width: 75% !important; }
+  .tourist-image-card { flex: 0 0 92% !important; width: 92% !important; }
 }
